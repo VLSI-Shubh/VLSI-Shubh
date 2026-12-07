@@ -105,3 +105,29 @@ if ('IntersectionObserver' in window) {
     });
   });
 })();
+
+// Certificate preview modal
+(function(){
+  const modal = document.getElementById('previewModal');
+  const img = document.getElementById('modalImg');
+  const title = document.getElementById('modalTitle');
+  const closeBtn = document.getElementById('modalClose');
+  if (!modal) return;
+
+  const open = (src, t) => {
+    img.src = src; title.textContent = t || 'Preview';
+    modal.classList.add('open'); document.body.style.overflow = 'hidden';
+  };
+  const close = () => {
+    modal.classList.remove('open'); img.removeAttribute('src'); document.body.style.overflow = '';
+  };
+
+  document.querySelectorAll('.cert-image[data-preview]').forEach(el => {
+    const go = () => open(el.dataset.preview, el.dataset.title);
+    el.addEventListener('click', go);
+    el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+  });
+  closeBtn.addEventListener('click', close);
+  modal.addEventListener('click', e => { if (e.target === modal) close(); });
+  window.addEventListener('keydown', e => { if (e.key === 'Escape' && modal.classList.contains('open')) close(); });
+})();

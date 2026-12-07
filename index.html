@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Shubham Upadhyay | Digital IC Design Engineer (RTL & FPGA/ASIC Design)</title>
+<title>Shubham Upadhyay | Electrical & Hardware Engineer</title>
 
-<meta name="description" content="Shubham Upadhyay – Digital IC Design Engineer: RTL design, verification, synthesis, physical design, and FPGA projects."/>
-<meta property="og:title" content="Shubham Upadhyay | Digital IC Design Engineer (RTL &amp; FPGA/ASIC Design)"/>
-<meta property="og:description" content="RTL design, verification, synthesis, and physical implementation portfolio."/>
+<meta name="description" content="Shubham Upadhyay – Electrical &amp; Hardware Engineer: power systems, digital IC design (RTL to GDSII), embedded firmware, and hardware quality."/>
+<meta property="og:title" content="Shubham Upadhyay | Electrical &amp; Hardware Engineer"/>
+<meta property="og:description" content="Power systems, digital IC design, embedded firmware, and hardware quality portfolio."/>
 <meta property="og:type" content="website"/>
 <meta name="theme-color" content="#06B6D4"/>
 
@@ -42,6 +42,7 @@
     <a href="#featured-blog" class="nav-link">Blog</a>
     <a href="#skills" class="nav-link">Skills</a>
     <a href="#experience" class="nav-link">Experience</a>
+    <a href="#electrical-projects" class="nav-link">Project History</a>
     <a href="#certifications" class="nav-link">Certifications</a>
     <a href="#contact" class="nav-link">Contact</a>
   </div>
@@ -52,26 +53,13 @@
         <img src="assets/profile/headshot.jpeg" alt="Shubham Upadhyay" loading="eager">
       </div>
       <div class="logo-name">Shubham Upadhyay</div>
-      <div class="logo-subtitle">Digital IC Design Engineer (RTL &amp; FPGA/ASIC Design)</div>
-      <h2>Crafting High-Performance Silicon from RTL to Tapeout</h2>
+      <div class="logo-subtitle">Electrical &amp; Hardware Engineer</div>
+      <h2>Power Systems, Digital IC Design and Hardware Quality</h2>
+      <div class="current-role">Currently: <strong>Customer Quality Specialist</strong> at ABB &middot; Power systems &amp; hardware quality</div>
       <div class="cta-row">
         <a class="btn" href="#projects">View Projects</a>
         <a class="btn outline" href="https://github.com/VLSI-Shubh" target="_blank" rel="noopener">GitHub</a>
         <a class="btn outline" href="https://linkedin.com/in/shubhamupadhyay0804" target="_blank" rel="noopener">LinkedIn</a>
-      </div>
-      <div class="stats-grid">
-        <div class="stat-card">
-          <div class="stat-number">15+</div>
-          <div class="stat-label">RTL Projects</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-number">8</div>
-          <div class="stat-label">FPGA Designs</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-number">98%</div>
-          <div class="stat-label">Coverage</div>
-        </div>
       </div>
     </div>
   </header>
@@ -82,6 +70,41 @@
   <div class="section-inner">
     <h2 class="section-title">Featured Projects</h2>
     <div class="cards">
+
+      <article class="card">
+        <div class="project-image">
+          <img src="assets/projects/tpu-core.png" alt="4x4 systolic array TPU final GDSII layout on Sky130" loading="lazy">
+        </div>
+        <h3>4×4 Systolic Array TPU: RTL to GDSII</h3>
+        <p style="color:var(--muted); margin:.5rem 0">
+          TPU-style matrix engine with a 4×4 grid of saturating MAC cells, dual-port SRAM operand banks, and an FSM controller, taken from RTL through Yosys synthesis and the OpenLane/OpenROAD flow to a clean GDSII on SKY130.
+        </p>
+        <div class="project-meta">
+          <div class="metric-item">
+            <div class="metric-value">4×4</div>
+            <div class="metric-label">Systolic Array</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">INT8→16</div>
+            <div class="metric-label">Saturating MAC</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">100 MHz</div>
+            <div class="metric-label">Timing Met</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">DRC/LVS</div>
+            <div class="metric-label">Clean</div>
+          </div>
+        </div>
+        <div class="pills">
+          <span class="pill">Systolic Array</span>
+          <span class="pill">Verilog</span>
+          <span class="pill">OpenLane</span>
+          <span class="pill">Physical Design</span>
+        </div>
+        <a class="btn outline" href="https://github.com/VLSI-Shubh/Tensor-Processing-Unit-TPU" target="_blank" rel="noopener" style="margin-top:.5rem">View on GitHub →</a>
+      </article>
 
       <article class="card">
         <div class="project-image">
@@ -186,216 +209,6 @@
           <span class="pill">CPU Design</span>
         </div>
         <a class="btn outline" href="https://github.com/VLSI-Shubh/RISCV-32I-Processor" target="_blank" rel="noopener" style="margin-top:.5rem">View on GitHub →</a>
-      </article>
-
-      <article class="card">
-        <div class="project-image">
-          <img src="assets/projects/async-fifo.png" alt="Asynchronous FIFO with dual clock domains" loading="lazy">
-        </div>
-        <h3>Asynchronous FIFO (Dual-Clock)</h3>
-        <p style="color:var(--muted); margin:.5rem 0">
-          Dual-clock asynchronous FIFO with Gray-coded pointers, synchronizers, and focused CDC verification.
-        </p>
-        <div class="project-meta">
-          <div class="metric-item">
-            <div class="metric-value">2</div>
-            <div class="metric-label">Clock Domains</div>
-          </div>
-          <div class="metric-item">
-            <div class="metric-value">Gray</div>
-            <div class="metric-label">Pointers</div>
-          </div>
-          <div class="metric-item">
-            <div class="metric-value">CDC</div>
-            <div class="metric-label">Safe</div>
-          </div>
-          <div class="metric-item">
-            <div class="metric-value">TB</div>
-            <div class="metric-label">Randomized</div>
-          </div>
-        </div>
-        <div class="pills">
-          <span class="pill">Verilog</span>
-          <span class="pill">CDC</span>
-          <span class="pill">FIFO</span>
-          <span class="pill">Verification</span>
-        </div>
-        <a class="btn outline" href="https://github.com/VLSI-Shubh/Asynchronous-FIFO" target="_blank" rel="noopener" style="margin-top:.5rem">View on GitHub →</a>
-      </article>
-
-      <article class="card">
-        <div class="project-image">
-          <img src="assets/projects/traffic-fsm.png" alt="Smart traffic controller state diagram" loading="lazy">
-        </div>
-        <h3>Smart Traffic Light Controller FSM</h3>
-        <p style="color:var(--muted); margin:.5rem 0">
-          Sensor-driven traffic controller with emergency override, adaptive timing, and waveform-verified state coverage.
-        </p>
-        <div class="project-meta">
-          <div class="metric-item">
-            <div class="metric-value">8</div>
-            <div class="metric-label">States</div>
-          </div>
-          <div class="metric-item">
-            <div class="metric-value">100%</div>
-            <div class="metric-label">FSM Cov</div>
-          </div>
-          <div class="metric-item">
-            <div class="metric-value">One-hot</div>
-            <div class="metric-label">Encoding</div>
-          </div>
-          <div class="metric-item">
-            <div class="metric-value">TB</div>
-            <div class="metric-label">Constrained</div>
-          </div>
-        </div>
-        <div class="pills">
-          <span class="pill">FSM</span>
-          <span class="pill">Verilog</span>
-          <span class="pill">Timing</span>
-          <span class="pill">Control Logic</span>
-        </div>
-        <a class="btn outline" href="https://github.com/VLSI-Shubh/Smart-Traffic-Controller-FSM" target="_blank" rel="noopener" style="margin-top:.5rem">View on GitHub →</a>
-      </article>
-
-      <article class="card">
-        <div class="project-image">
-          <img src="assets/projects/sync-fifo.png" alt="Synchronous FIFO block diagram" loading="lazy">
-        </div>
-        <h3>Synchronous FIFO with Gray Code Pointers</h3>
-        <p style="color:var(--muted); margin:.5rem 0">
-          Production-ready FIFO with Gray-code pointers, full/empty detection, and clean CDC boundaries for SoC datapaths.
-        </p>
-        <div class="project-meta">
-          <div class="metric-item">
-            <div class="metric-value">Sync</div>
-            <div class="metric-label">Clocking</div>
-          </div>
-          <div class="metric-item">
-            <div class="metric-value">Gray</div>
-            <div class="metric-label">Pointers</div>
-          </div>
-          <div class="metric-item">
-            <div class="metric-value">Param</div>
-            <div class="metric-label">Depth/Width</div>
-          </div>
-          <div class="metric-item">
-            <div class="metric-value">TB</div>
-            <div class="metric-label">Self-Checking</div>
-          </div>
-        </div>
-        <div class="pills">
-          <span class="pill">Verilog</span>
-          <span class="pill">SystemVerilog</span>
-          <span class="pill">FIFO</span>
-          <span class="pill">CDC</span>
-        </div>
-        <a class="btn outline" href="https://github.com/VLSI-Shubh/Synchronous-FIFO" target="_blank" rel="noopener" style="margin-top:.5rem">View on GitHub →</a>
-      </article>
-
-      <article class="card">
-        <div class="project-image">
-          <img src="assets/projects/sram.png" alt="Dual-port SRAM architecture" loading="lazy">
-        </div>
-        <h3>Dual-Port SRAM with Collision Detection</h3>
-        <p style="color:var(--muted); margin:.5rem 0">
-          True dual-port memory with configurable depth/width, read-during-write definition, and collision detection.
-        </p>
-        <div class="project-meta">
-          <div class="metric-item">
-            <div class="metric-value">2</div>
-            <div class="metric-label">R/W Ports</div>
-          </div>
-          <div class="metric-item">
-            <div class="metric-value">Sync</div>
-            <div class="metric-label">Access</div>
-          </div>
-          <div class="metric-item">
-            <div class="metric-value">Flags</div>
-            <div class="metric-label">Collisions</div>
-          </div>
-          <div class="metric-item">
-            <div class="metric-value">RTL</div>
-            <div class="metric-label">Synth-Ready</div>
-          </div>
-        </div>
-        <div class="pills">
-          <span class="pill">Memory</span>
-          <span class="pill">Verilog</span>
-          <span class="pill">Dual-Port</span>
-          <span class="pill">Verification</span>
-        </div>
-        <a class="btn outline" href="https://github.com/VLSI-Shubh/SRAM" target="_blank" rel="noopener" style="margin-top:.5rem">View on GitHub →</a>
-      </article>
-
-      <article class="card">
-        <div class="project-image">
-          <img src="assets/projects/dadda-multiplier.png" alt="8x8 Dadda multiplier reduction tree" loading="lazy">
-        </div>
-        <h3>8×8 Dadda Multiplier Analysis</h3>
-        <p style="color:var(--muted); margin:.5rem 0">
-          Structural implementation of an 8×8 Dadda multiplier with delay and power analysis at 45&nbsp;nm.
-        </p>
-        <div class="project-meta">
-          <div class="metric-item">
-            <div class="metric-value">8×8</div>
-            <div class="metric-label">Operands</div>
-          </div>
-          <div class="metric-item">
-            <div class="metric-value">Tree</div>
-            <div class="metric-label">Reduction</div>
-          </div>
-          <div class="metric-item">
-            <div class="metric-value">45&nbsp;nm</div>
-            <div class="metric-label">Node</div>
-          </div>
-          <div class="metric-item">
-            <div class="metric-value">SPICE</div>
-            <div class="metric-label">Analysis</div>
-          </div>
-        </div>
-        <div class="pills">
-          <span class="pill">Arithmetic</span>
-          <span class="pill">Low Power</span>
-          <span class="pill">SPICE</span>
-          <span class="pill">Timing</span>
-        </div>
-        <a class="btn outline" href="https://github.com/VLSI-Shubh/Delay-and-Power-Analysis-of-a-Static-8x8-Dadda-Multiplier-Circuit" target="_blank" rel="noopener" style="margin-top:.5rem">View on GitHub →</a>
-      </article>
-
-      <article class="card">
-        <div class="project-image">
-          <img src="assets/projects/lfsr.png" alt="LFSR feedback taps diagram" loading="lazy">
-        </div>
-        <h3>Linear Feedback Shift Register</h3>
-        <p style="color:var(--muted); margin:.5rem 0">
-          Parameterizable LFSR for pseudo-random sequence generation, suitable for DFT pattern generation and simple cryptographic primitives.
-        </p>
-        <div class="project-meta">
-          <div class="metric-item">
-            <div class="metric-value">Param</div>
-            <div class="metric-label">Width</div>
-          </div>
-          <div class="metric-item">
-            <div class="metric-value">Taps</div>
-            <div class="metric-label">Configurable</div>
-          </div>
-          <div class="metric-item">
-            <div class="metric-value">PRBS</div>
-            <div class="metric-label">Sequence</div>
-          </div>
-          <div class="metric-item">
-            <div class="metric-value">TB</div>
-            <div class="metric-label">Coverage</div>
-          </div>
-        </div>
-        <div class="pills">
-          <span class="pill">Verilog</span>
-          <span class="pill">DFT</span>
-          <span class="pill">PRBS</span>
-          <span class="pill">Digital Design</span>
-        </div>
-        <a class="btn outline" href="https://github.com/VLSI-Shubh/Linear-Feedback-Shift-Register-LFSR-" target="_blank" rel="noopener" style="margin-top:.5rem">View on GitHub →</a>
       </article>
 
       <article class="card">
@@ -565,154 +378,76 @@
         <h2 class="section-title">Technical Skills</h2>
         <div class="cards">
           <div class="card">
-            <h3>Hardware Description Languages</h3>
+            <h3>Power Equipment, Testing &amp; Quality</h3>
             <div class="pills">
-              <span class="pill">Verilog</span>
-              <span class="pill">SystemVerilog</span>
-              <span class="pill">VHDL</span>
+              <span class="pill">STS (200A&ndash;3000A)</span>
+              <span class="pill">UPS (MegaFlex, TLE)</span>
+              <span class="pill">Factory Acceptance Testing</span>
+              <span class="pill">Root Cause Analysis</span>
+              <span class="pill">Daisy / Tera Term</span>
+              <span class="pill">Windchill PLM</span>
+              <span class="pill">Lean Six Sigma</span>
             </div>
           </div>
           <div class="card">
-            <h3>RTL Design</h3>
+            <h3>Power Systems &amp; Electrical Design</h3>
             <div class="pills">
-              <span class="pill">FSM Design</span>
-              <span class="pill">Datapath/Controller</span>
-              <span class="pill">Pipelining</span>
-              <span class="pill">CDC</span>
-              <span class="pill">Low Power</span>
-              <span class="pill">Arithmetic Units</span>
+              <span class="pill">ETAP</span>
+              <span class="pill">Short Circuit &amp; Load Flow</span>
+              <span class="pill">Protection Coordination</span>
+              <span class="pill">Arc Flash</span>
+              <span class="pill">Cable Sizing</span>
+              <span class="pill">AutoCAD</span>
+              <span class="pill">NEC / IEC</span>
             </div>
           </div>
           <div class="card">
-            <h3>Verification</h3>
+            <h3>Scripting &amp; Automation</h3>
             <div class="pills">
-              <span class="pill">SystemVerilog Assertions</span>
-              <span class="pill">UVM</span>
-              <span class="pill">Coverage-Driven</span>
-              <span class="pill">Formal Verification</span>
-              <span class="pill">Waveform Debug</span>
+              <span class="pill">Python</span>
+              <span class="pill">TCL</span>
+              <span class="pill">Perl</span>
+              <span class="pill">Shell</span>
+              <span class="pill">Make</span>
+              <span class="pill">Git</span>
             </div>
           </div>
           <div class="card">
-            <h3>Synthesis & Timing</h3>
+            <h3>Embedded &amp; Firmware</h3>
             <div class="pills">
-              <span class="pill">Synopsys DC</span>
-              <span class="pill">Genus</span>
-              <span class="pill">Yosys</span>
-              <span class="pill">SDC Constraints</span>
-              <span class="pill">STA</span>
-              <span class="pill">CTS</span>
+              <span class="pill">C/C++</span>
+              <span class="pill">ESP32</span>
+              <span class="pill">FreeRTOS</span>
+              <span class="pill">MQTT</span>
+              <span class="pill">OTA</span>
+              <span class="pill">Docker / Linux</span>
             </div>
           </div>
           <div class="card">
-            <h3>Physical Design</h3>
-            <div class="pills">
-              <span class="pill">Floorplanning</span>
-              <span class="pill">Placement</span>
-              <span class="pill">Routing</span>
-              <span class="pill">DRC/LVS</span>
-              <span class="pill">OpenROAD</span>
-              <span class="pill">IR Drop</span>
-            </div>
-          </div>
-          <div class="card">
-            <h3>EDA Tools</h3>
+            <h3>EDA &amp; FPGA Tools</h3>
             <div class="pills">
               <span class="pill">Vivado</span>
               <span class="pill">Quartus</span>
               <span class="pill">ModelSim</span>
               <span class="pill">VCS</span>
-              <span class="pill">Icarus</span>
               <span class="pill">GTKWave</span>
-              <span class="pill">Verdi</span>
+              <span class="pill">Xilinx / Intel FPGAs</span>
             </div>
           </div>
           <div class="card">
-            <h3>Design for Test</h3>
+            <h3>Digital IC Design</h3>
             <div class="pills">
-              <span class="pill">Scan Insertion</span>
-              <span class="pill">ATPG</span>
-              <span class="pill">Boundary Scan</span>
-              <span class="pill">BIST</span>
-              <span class="pill">Fault Simulation</span>
-            </div>
-          </div>
-          <div class="card">
-            <h3>Scripting & Automation</h3>
-            <div class="pills">
-              <span class="pill">Python</span>
-              <span class="pill">TCL</span>
-              <span class="pill">Perl</span>
-              <span class="pill">Make</span>
-              <span class="pill">Shell</span>
-              <span class="pill">Git</span>
-              <span class="pill">CI/CD</span>
-            </div>
-          </div>
-          <div class="card">
-            <h3>Bus Protocols</h3>
-            <div class="pills">
-              <span class="pill">AMBA (AHB/APB)</span>
-              <span class="pill">AXI</span>
-              <span class="pill">Wishbone</span>
-              <span class="pill">UART</span>
-              <span class="pill">SPI</span>
-              <span class="pill">I2C</span>
-            </div>
-          </div>
-          <div class="card">
-            <h3>FPGA Platforms</h3>
-            <div class="pills">
-              <span class="pill">Xilinx (Artix-7, Zynq)</span>
-              <span class="pill">Intel (Cyclone, Arria)</span>
-              <span class="pill">ChipScope/ILA</span>
-              <span class="pill">FPGA Debug</span>
-            </div>
-          </div>
-          <div class="card">
-            <h3>Embedded Firmware</h3>
-            <div class="pills">
-              <span class="pill">C/C++</span>
-              <span class="pill">Embedded C</span>
-              <span class="pill">ESP32</span>
-              <span class="pill">Interrupts</span>
-              <span class="pill">LittleFS</span>
-            </div>
-          </div>
-          <div class="card">
-            <h3>RTOS & Connectivity</h3>
-            <div class="pills">
-              <span class="pill">FreeRTOS</span>
-              <span class="pill">Wi-Fi Provisioning</span>
-              <span class="pill">MQTT</span>
-              <span class="pill">OTA</span>
-              <span class="pill">HTTP/WebServer</span>
-              <span class="pill">WebSockets</span>
-            </div>
-          </div>
-          <div class="card">
-            <h3>Sensors</h3>
-            <div class="pills">
-              <span class="pill">1-Wire (DS18B20)</span>
-              <span class="pill">MPU6050</span>
-              <span class="pill">BME280</span>
-              <span class="pill">DS18B20</span>
-              <span class="pill">DHT22</span>
-              <span class="pill">BMP280</span>
-              <span class="pill">BH1750</span>
-              <span class="pill">HC-SR04</span>
-              <span class="pill">INA219</span>
-            </div>
-          </div>
-          <div class="card">
-            <h3>Debugging & Deployment</h3>
-            <div class="pills">
-              <span class="pill">GDB</span>
-              <span class="pill">JTAG</span>
-              <span class="pill">Serial Logging</span>
-              <span class="pill">Docker</span>
-              <span class="pill">MQTT Broker</span>
-              <span class="pill">Linux</span>
+              <span class="pill">Verilog</span>
+              <span class="pill">SystemVerilog</span>
+              <span class="pill">VHDL</span>
+              <span class="pill">FSM / Pipelining / CDC</span>
+              <span class="pill">AMBA / AXI</span>
+              <span class="pill">SVA / UVM</span>
+              <span class="pill">Coverage-Driven Verification</span>
+              <span class="pill">Yosys / Genus</span>
+              <span class="pill">SDC / STA</span>
+              <span class="pill">OpenROAD / OpenLane</span>
+              <span class="pill">DRC / LVS</span>
             </div>
           </div>
         </div>
@@ -725,9 +460,37 @@
         <div class="timeline">
           <div class="timeline-item">
             <div class="card">
+              <h3>Customer Quality Specialist</h3>
+              <p style="color:var(--muted); margin:.25rem 0 .75rem;">
+                ABB | Richmond, US | Aug 2026 &ndash; Present
+              </p>
+                            <ul style="color:var(--muted); line-height:1.75; margin:0; padding-left:1.2rem">
+                <li>Serve as the technical point of contact for the team across all ABB products, bridging the technical and quality sides of customer-reported issues.</li>
+                <li>Support troubleshooting of STS and UPS equipment by analyzing alarms, event logs and control behavior to identify the root cause of failures.</li>
+                <li>Drive quality-related activities including failure investigation, corrective actions and documentation, working with Product &amp; Test Engineering, Production and Quality teams.</li>
+                <li>Author technical guides on the architecture, operation and troubleshooting of ABB LV and MV UPS systems to accelerate onboarding of new team members and support consistent fault diagnosis.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="card">
+              <h3>Manufacturing Quality Tester</h3>
+              <p style="color:var(--muted); margin:.25rem 0 .75rem;">
+                ABB | Richmond, US | Mar 2026 &ndash; Aug 2026
+              </p>
+              <ul style="color:var(--muted); line-height:1.75; margin:0; padding-left:1.2rem">
+                <li>Conducted pre-testing and Factory Acceptance Testing (FAT) on ABB Static Transfer Switch (STS) systems (200A&ndash;3000A) and UPS platforms including MegaFlex and TLE, validating electrical performance, protection logic, and shipment readiness.</li>
+                <li>Troubleshot STS and UPS equipment by analyzing alarms, event logs, and control responses across electrical, control, firmware, and configuration domains.</li>
+                <li>Executed TLE/MegaFlex firmware updates and configuration validation using Daisy, and configured and validated STS units over TCP/IP via Tera Term as part of FAT procedures.</li>
+                <li>Worked with Product &amp; Test Engineering, Production, and Quality teams on failure investigation, root cause analysis, and manufacturing readiness.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="card">
               <h3>Firmware/Hardware Engineer</h3>
               <p style="color:var(--muted); margin:.25rem 0 .75rem;">
-                WinWinLabs (Volunteer) | Remote | Aug 2025 – Present
+                WinWinLabs (Volunteer) | Remote | Aug 2025 – Jan 2026
               </p>
               <ul style="color:var(--muted); line-height:1.75; margin:0; padding-left:1.2rem">
                 <li>Developed C/C++ firmware for ESP32 IoT devices supporting multi-sensor telemetry, MQTT communication, OTA updates, and local persistence under real-time constraints.</li>
@@ -769,6 +532,8 @@
               <ul style="color:var(--muted); line-height:1.75; margin:0; padding-left:1.2rem">
                 <li>Coordinated electrical design and procurement for industrial automation projects</li>
                 <li>Led team of 5 engineers in power distribution and control systems implementation</li>
+                <li>Handled electrical scope for marine retrofits (ballast water treatment, SOx scrubbers, hybrid drive study): load lists, cable schedules, short circuit checks, and integration drawings for multiple vessels.</li>
+                <li>Supported shipboard site visits and coordination with shipyards and vendors.</li>
               </ul>
             </div>
           </div>
@@ -781,6 +546,32 @@
               <ul style="color:var(--muted); line-height:1.75; margin:0; padding-left:1.2rem">
                 <li>Delivered detailed electrical designs and CAD drawings for oil & gas industry clients</li>
                 <li>Ensured compliance with international standards (IEC, IEEE) in all deliverables</li>
+                <li>Produced load lists, single line diagrams, cable schedules, and calculations for LV distribution, lighting, and earthing using ETAP, Dialux, and CAD tools.</li>
+                <li>Coordinated with vendors and internal disciplines to close technical queries and support procurement.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="card">
+              <h3>M.S. Electrical and Computer Engineering</h3>
+              <p style="color:var(--muted); margin:.25rem 0 .75rem;">
+                Purdue University | West Lafayette, IN | Aug 2023 &ndash; Aug 2025
+              </p>
+              <ul style="color:var(--muted); line-height:1.75; margin:0; padding-left:1.2rem">
+                <li>Focused on digital design, power systems, protection and coordination, and systems design.</li>
+                <li>Graduate teaching assistant supporting design reviews, testing, and commissioning-style activities.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="card">
+              <h3>B.E. Electrical Engineering</h3>
+              <p style="color:var(--muted); margin:.25rem 0 .75rem;">
+                University of Mumbai | Mumbai, IN | Jul 2015 &ndash; May 2019
+              </p>
+              <ul style="color:var(--muted); line-height:1.75; margin:0; padding-left:1.2rem">
+                <li>Core coursework in power systems, machines, and control.</li>
+                <li>Capstone: behavioral analysis of changes in electrical consumption due to consumer behavior.</li>
               </ul>
             </div>
           </div>
@@ -788,16 +579,177 @@
       </div>
     </section>
 
+    <!-- ELECTRICAL PROJECTS -->
+    <section id="electrical-projects" class="reveal">
+      <div class="section-inner">
+        <h2 class="section-title">Project History</h2>
+        <div class="proj-timeline">
+          <div class="proj-year">
+            <div class="proj-year-label">2019</div>
+            <article class="card proj-card">
+              <h3>Effluent treatment plant at ADB GCS Tripura</h3>
+              <div class="proj-meta">Company: Petrocil Engineering Consultancy for ONGC - Jul 2019 to Jan 2021</div>
+              <ul>
+                <li>Produced single line diagrams, cable schedules, and grounding and lighting layouts for the effluent treatment plant.</li>
+                <li>Carried out short circuit checks and basic coordination inputs for LV switchgear and feeders.</li>
+                <li>Visited site to address field engineering queries and align drawings with actual routing and construction progress.</li>
+              </ul>
+            </article>
+            <article class="card proj-card">
+              <h3>150 MLD desalination plant electrical design support</h3>
+              <div class="proj-meta">Company: Petrocil Engineering Consultancy for CMWSSB - Aug 2019</div>
+              <ul>
+                <li>Contributed to load estimation and basic single line diagrams for selected process areas.</li>
+                <li>Worked on lighting layouts and small power distribution concepts for plant buildings.</li>
+                <li>Supported preparation of early stage FEED and bill of quantities information for the electrical scope.</li>
+              </ul>
+            </article>
+          </div>
+          <div class="proj-year">
+            <div class="proj-year-label">2020</div>
+            <article class="card proj-card">
+              <h3>BOG gas compressor electrical package</h3>
+              <div class="proj-meta">Company: Petrocil Engineering Consultancy for Kokan LNG - Jan 2020 to Jul 2020</div>
+              <ul>
+                <li>Completed short circuit analysis, breaker selection, and cable sizing for MCCs and LV panels feeding the compressor package.</li>
+                <li>Prepared lighting and small power layouts for associated areas and auxiliary equipment.</li>
+                <li>Coordinated design details with vendors and reviewed datasheets for compliance with project standards.</li>
+              </ul>
+            </article>
+            <article class="card proj-card">
+              <h3>Cyclic steam stimulation pilot electrical scope</h3>
+              <div class="proj-meta">Company: Petrocil Engineering Consultancy for ONGC - May 2020</div>
+              <ul>
+                <li>Prepared preliminary load list, single line diagram concepts, and cable sizing assumptions for the pilot development.</li>
+                <li>Outlined protection and short circuit design basis to guide later stages of detailed engineering.</li>
+                <li>Supported early cost and bill of quantities estimates for the electrical portion of the pilot.</li>
+              </ul>
+            </article>
+            <article class="card proj-card">
+              <h3>Aishwariya Barmer Hill Phase 2 development</h3>
+              <div class="proj-meta">Company: Petrocil Engineering Consultancy - Jul 2020 to Jan 2022</div>
+              <ul>
+                <li>Prepared single line diagrams, cable sizing calculations, and load lists for brownfield expansion areas.</li>
+                <li>Performed short circuit checks and protection coordination inputs for LV distribution equipment.</li>
+                <li>Visited site to review routing, space constraints, and alignment between layout and existing installations.</li>
+              </ul>
+            </article>
+          </div>
+          <div class="proj-year">
+            <div class="proj-year-label">2021</div>
+            <article class="card proj-card">
+              <h3>Bisat Shuaiba field development pre bid package</h3>
+              <div class="proj-meta">Company: Petrocil Engineering Consultancy - Jan 2021</div>
+              <ul>
+                <li>Developed LV distribution concepts and preliminary equipment sizing basis for pre bid engineering.</li>
+                <li>Outlined protection strategy and short circuit criteria to be used in later detailed design stages.</li>
+                <li>Compiled preliminary bill of quantities and interface notes for coordination with other disciplines.</li>
+              </ul>
+            </article>
+          </div>
+          <div class="proj-year">
+            <div class="proj-year-label">2022</div>
+            <article class="card proj-card">
+              <h3>Ballast water treatment system installation for MONTE series vessels</h3>
+              <div class="proj-meta">Company: 21 Knots Engineering and Consultancy - Feb 2022 to Jul 2022</div>
+              <ul>
+                <li>Designed power and control integration for ballast water treatment systems on MONTE series vessels.</li>
+                <li>Completed cable sizing and short circuit checks for MCC feeders and distribution panels supplying the BWTS.</li>
+                <li>Supported onboard review and routing checks to confirm equipment locations and cable paths before installation.</li>
+              </ul>
+            </article>
+            <article class="card proj-card">
+              <h3>SOx scrubber retrofit on MSC Beijing class vessels</h3>
+              <div class="proj-meta">Company: 21 Knots Engineering and Consultancy - Apr 2022 to Sep 2022</div>
+              <ul>
+                <li>Prepared integration drawings and breaker sizing checks for SOx scrubber systems tied into existing shipboard distribution.</li>
+                <li>Reviewed short circuit levels and device ratings to confirm adequate margins under new loading conditions.</li>
+                <li>Coordinated technical details with scrubber vendor engineering teams and supported shipyard implementation.</li>
+              </ul>
+            </article>
+            <article class="card proj-card">
+              <h3>Ballast water treatment system installation on Sai Sunshine vessel</h3>
+              <div class="proj-meta">Company: 21 Knots Engineering and Consultancy - Jul 2022 to Nov 2022</div>
+              <ul>
+                <li>Evaluated power demand and carried out cable sizing and protection checks for the BWTS package.</li>
+                <li>Completed a site visit on board to confirm clearances, routing, and tie in points for power and control wiring.</li>
+                <li>Issued markups and installation notes for shipyard teams to reduce rework during retrofit.</li>
+              </ul>
+            </article>
+          </div>
+          <div class="proj-year">
+            <div class="proj-year-label">2023</div>
+            <article class="card proj-card">
+              <h3>Ballast water treatment system installation on LOG-IN Pantanal and sister vessels</h3>
+              <div class="proj-meta">Company: 21 Knots Engineering and Consultancy - Oct 2022 to Feb 2023</div>
+              <ul>
+                <li>Produced electrical integration plans for BWTS, including breaker selection, short circuit checks, and MCC tie ins.</li>
+                <li>Defined cable routing and termination information to support multiple sister vessels with a consistent design.</li>
+                <li>Handled technical clarifications between shipowner, yard, and vendor during installation and testing.</li>
+              </ul>
+            </article>
+            <article class="card proj-card">
+              <h3>Ballast water treatment system installation on TMC Providence vessel</h3>
+              <div class="proj-meta">Company: 21 Knots Engineering and Consultancy - Dec 2022 to Apr 2023</div>
+              <ul>
+                <li>Prepared load checks, panel updates, and short circuit study inputs for the BWTS electrical scope.</li>
+                <li>Carried out a shipboard walkthrough to validate equipment mounting, cable routes, and interface points.</li>
+                <li>Assisted in resolving site queries during retrofit and commissioning stages.</li>
+              </ul>
+            </article>
+            <article class="card proj-card">
+              <h3>Diesel tugboat hybrid drive electrical study</h3>
+              <div class="proj-meta">Company: 21 Knots Engineering and Consultancy - May 2023 to Jun 2023</div>
+              <ul>
+                <li>Performed load sizing and short circuit checks for hybrid drive integration on an existing diesel tugboat.</li>
+                <li>Reviewed inverter, charger, and distribution loading and documented the impact on switchboards and feeders.</li>
+                <li>Prepared electrical integration notes and support drawings for shipyard teams implementing the conversion.</li>
+              </ul>
+            </article>
+          </div>
+          <div class="proj-year">
+            <div class="proj-year-label">2024</div>
+            <article class="card proj-card">
+              <h3>Marposs electrical system optimization</h3>
+              <div class="proj-meta">Company: Thyssenkrupp Crankshaft Company (Marposs subsystems) - May 2024 to Aug 2024</div>
+              <ul>
+                <li>Improved signal integrity by redesigning input and output interface paths and grounding points for measurement and inspection systems.</li>
+                <li>Updated wiring layouts and terminal arrangements to reduce noise and nuisance trips during production testing.</li>
+                <li>Developed commissioning and debug checklists that supported faster fault isolation and more consistent sign off.</li>
+              </ul>
+            </article>
+          </div>
+          <div class="proj-year">
+            <div class="proj-year-label">2025</div>
+            <article class="card proj-card">
+              <h3>ESP32 multi-sensor IoT edge-to-cloud system</h3>
+              <div class="proj-meta">Company: WinWinLabs (Firmware/Hardware Engineer, volunteer) - Aug 2025 to Jan 2026</div>
+              <ul>
+                <li>Built a FreeRTOS-based firmware platform for ESP32 multi-sensor telemetry with real-time data acquisition and local buffering.</li>
+                <li>Implemented MQTT-based cloud synchronization with LittleFS-backed local persistence to ensure robust delivery under intermittent network conditions.</li>
+                <li>Added over-the-air (OTA) firmware update support, enabling remote updates to deployed devices without physical access.</li>
+                <li>Containerized supporting services with Docker on Linux to test and validate the edge-to-cloud pipeline end to end.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+        <p style="color:var(--muted); font-size:.9rem; margin-top:1.2rem; text-align:center">
+          Note: Company names are shown for context. Detailed documents and drawings are not displayed to respect NDA and client confidentiality.
+        </p>
+      </div>
+    </section>
+
     <section id="certifications" class="reveal">
       <div class="section-inner">
         <h2 class="section-title">Certifications</h2>
         <p style="font-size:1.05rem; color:var(--muted); max-width:640px; margin:0 auto 2rem;">
-          Selected coursework and industry training across computer architecture, RISC-V, Git, RTL design, and Cadence flows.
+          Selected coursework and industry training across VLSI flows, power systems, safety, and quality. Click any certificate to preview it.
         </p>
         <div class="cert-grid">
           <article class="card cert-card">
-            <div class="cert-image">
+            <div class="cert-image" data-preview="assets/certifications/cadence-rtl-gds.png" data-title="Cadence RTL-to-GDSII Flow certificate" role="button" tabindex="0" aria-label="Preview Cadence RTL-to-GDSII Flow certificate">
               <img src="assets/certifications/cadence-rtl-gds.png" alt="Cadence RTL-to-GDSII Flow certificate" loading="lazy">
+              <span class="cert-zoom">Preview</span>
             </div>
             <div class="cert-status">Completed · Cadence</div>
             <h3 class="cert-title">Cadence RTL-to-GDSII Flow v7.0</h3>
@@ -807,8 +759,9 @@
             <span class="cert-tag">Physical Design Flow</span>
           </article>
           <article class="card cert-card">
-            <div class="cert-image">
+            <div class="cert-image" data-preview="assets/certifications/cadence-signoff.png" data-title="Digital Design and Signoff certificate" role="button" tabindex="0" aria-label="Preview Digital Design and Signoff certificate">
               <img src="assets/certifications/cadence-signoff.png" alt="Digital Design and Signoff certificate" loading="lazy">
+              <span class="cert-zoom">Preview</span>
             </div>
             <div class="cert-status">Completed · Cadence</div>
             <h3 class="cert-title">Digital Design and Signoff Academic Curriculum v1.0</h3>
@@ -818,8 +771,9 @@
             <span class="cert-tag">Digital Signoff</span>
           </article>
           <article class="card cert-card">
-            <div class="cert-image">
+            <div class="cert-image" data-preview="assets/certifications/udemy-sta1.png" data-title="Static Timing Analysis-1 (VSD)" role="button" tabindex="0" aria-label="Preview Static Timing Analysis-1 (VSD)">
               <img src="assets/certifications/udemy-sta1.png" alt="Static Timing Analysis-1 (VSD)" loading="lazy">
+              <span class="cert-zoom">Preview</span>
             </div>
             <div class="cert-status">Completed · Udemy</div>
             <h3 class="cert-title">Static Timing Analysis - Part 1</h3>
@@ -829,8 +783,9 @@
             <span class="cert-tag">Static Timing Analysis</span>
           </article>
           <article class="card cert-card">
-            <div class="cert-image">
+            <div class="cert-image" data-preview="assets/certifications/udemy-hdl.png" data-title="Verilog HDL_VLSI Hardware Design Comprehensive Masterclass" role="button" tabindex="0" aria-label="Preview Verilog HDL_VLSI Hardware Design Comprehensive Masterclass">
               <img src="assets/certifications/udemy-hdl.png" alt="Verilog HDL_VLSI Hardware Design Comprehensive Masterclass" loading="lazy">
+              <span class="cert-zoom">Preview</span>
             </div>
             <div class="cert-status">Completed · Udemy</div>
             <h3 class="cert-title">Verilog HDL Hardware Design Comprehensive Masterclass</h3>
@@ -840,8 +795,9 @@
             <span class="cert-tag">Verilog · HDL</span>
           </article>
           <article class="card cert-card">
-            <div class="cert-image">
+            <div class="cert-image" data-preview="assets/certifications/linkedin-arch.png" data-title="Computer Architecture Essentials certificate" role="button" tabindex="0" aria-label="Preview Computer Architecture Essentials certificate">
               <img src="assets/certifications/linkedin-arch.png" alt="Computer Architecture Essentials certificate" loading="lazy">
+              <span class="cert-zoom">Preview</span>
             </div>
             <div class="cert-status">Completed · LinkedIn Learning</div>
             <h3 class="cert-title">Computer Architecture Essentials</h3>
@@ -851,8 +807,9 @@
             <span class="cert-tag">Computer Architecture</span>
           </article>
           <article class="card cert-card">
-            <div class="cert-image">
+            <div class="cert-image" data-preview="assets/certifications/linkedin-riscv.png" data-title="Getting Started with RISC-V certificate" role="button" tabindex="0" aria-label="Preview Getting Started with RISC-V certificate">
               <img src="assets/certifications/linkedin-riscv.png" alt="Getting Started with RISC-V certificate" loading="lazy">
+              <span class="cert-zoom">Preview</span>
             </div>
             <div class="cert-status">Completed · LinkedIn Learning</div>
             <h3 class="cert-title">Getting Started with RISC-V</h3>
@@ -862,8 +819,9 @@
             <span class="cert-tag">RISC-V</span>
           </article>
           <article class="card cert-card">
-            <div class="cert-image">
+            <div class="cert-image" data-preview="assets/certifications/linkedin-git.png" data-title="Git Essential Training certificate" role="button" tabindex="0" aria-label="Preview Git Essential Training certificate">
               <img src="assets/certifications/linkedin-git.png" alt="Git Essential Training certificate" loading="lazy">
+              <span class="cert-zoom">Preview</span>
             </div>
             <div class="cert-status">Completed · LinkedIn Learning</div>
             <h3 class="cert-title">Git Essential Training</h3>
@@ -873,8 +831,9 @@
             <span class="cert-tag">Git / GitHub</span>
           </article>
           <article class="card cert-card">
-            <div class="cert-image">
+            <div class="cert-image" data-preview="assets/certifications/linkedin-perl.png" data-title="Perl 5 Essential Training certificate" role="button" tabindex="0" aria-label="Preview Perl 5 Essential Training certificate">
               <img src="assets/certifications/linkedin-perl.png" alt="Perl 5 Essential Training certificate" loading="lazy">
+              <span class="cert-zoom">Preview</span>
             </div>
             <div class="cert-status">Completed · LinkedIn Learning</div>
             <h3 class="cert-title">Learning Perl for EDA Scripting</h3>
@@ -884,8 +843,9 @@
             <span class="cert-tag">Perl · Scripting</span>
           </article>
           <article class="card cert-card">
-            <div class="cert-image">
+            <div class="cert-image" data-preview="assets/certifications/linkedin-verilog.png" data-title="Learning Verilog for FPGA Development certificate" role="button" tabindex="0" aria-label="Preview Learning Verilog for FPGA Development certificate">
               <img src="assets/certifications/linkedin-verilog.png" alt="Learning Verilog for FPGA Development certificate" loading="lazy">
+              <span class="cert-zoom">Preview</span>
             </div>
             <div class="cert-status">Completed · LinkedIn Learning</div>
             <h3 class="cert-title">Learning Verilog for FPGA Development</h3>
@@ -893,6 +853,130 @@
               Verilog RTL development for FPGA applications.
             </div>
             <span class="cert-tag">Verilog · FPGA</span>
+          </article>
+          <article class="card cert-card">
+            <div class="cert-image" data-preview="assets/certs/etap.jpg" data-title="ETAP Power System Analysis" role="button" tabindex="0" aria-label="Preview ETAP Power System Analysis">
+              <img src="assets/certs/etap.jpg" alt="ETAP Power System Analysis certificate" loading="lazy">
+              <span class="cert-zoom">Preview</span>
+            </div>
+            <div class="cert-status">Completed &middot; Udemy</div>
+            <h3 class="cert-title">ETAP Power System Analysis</h3>
+            <div class="cert-meta">Power system modeling, load flow, short circuit, and protection analysis in ETAP.</div>
+            <span class="cert-tag">Power Systems</span>
+          </article>
+          <article class="card cert-card">
+            <div class="cert-image" data-preview="assets/certs/arcflash.jpg" data-title="Arc Flash Safety Training" role="button" tabindex="0" aria-label="Preview Arc Flash Safety Training">
+              <img src="assets/certs/arcflash.jpg" alt="Arc Flash Safety Training certificate" loading="lazy">
+              <span class="cert-zoom">Preview</span>
+            </div>
+            <div class="cert-status">Completed &middot; Certificate of Completion</div>
+            <h3 class="cert-title">Arc Flash Safety Training</h3>
+            <div class="cert-meta">Arc flash hazards, incident energy, and electrical safety practices.</div>
+            <span class="cert-tag">Electrical Safety</span>
+          </article>
+          <article class="card cert-card">
+            <div class="cert-image" data-preview="assets/certs/osha10.jpg" data-title="OSHA 10-Hour General Industry" role="button" tabindex="0" aria-label="Preview OSHA 10-Hour General Industry">
+              <img src="assets/certs/osha10.jpg" alt="OSHA 10-Hour General Industry certificate" loading="lazy">
+              <span class="cert-zoom">Preview</span>
+            </div>
+            <div class="cert-status">Completed &middot; Summit Training Source / HSI</div>
+            <h3 class="cert-title">OSHA 10-Hour General Industry</h3>
+            <div class="cert-meta">Workplace safety fundamentals for general industry.</div>
+            <span class="cert-tag">Safety</span>
+          </article>
+          <article class="card cert-card">
+            <div class="cert-image" data-preview="assets/certs/solar.jpg" data-title="Solar Street Light Installation &amp; Commissioning" role="button" tabindex="0" aria-label="Preview Solar Street Light Installation &amp; Commissioning">
+              <img src="assets/certs/solar.jpg" alt="Solar Street Light Installation &amp; Commissioning certificate" loading="lazy">
+              <span class="cert-zoom">Preview</span>
+            </div>
+            <div class="cert-status">Completed &middot; Green India Initiative (Volunteering)</div>
+            <h3 class="cert-title">Solar Street Light Installation &amp; Commissioning</h3>
+            <div class="cert-meta">Hands-on installation and commissioning of solar street lighting.</div>
+            <span class="cert-tag">Renewables</span>
+          </article>
+        </div>
+        <h3 class="cert-subhead">ABB Internal Training</h3>
+        <p class="cert-subnote">Completed internally at ABB across manufacturing, testing, and commissioning for STS and UPS systems, plus quality, process improvement, and PLM coursework. Company-internal credentials, not third-party accredited.</p>
+        <div class="cert-grid">
+          <article class="card cert-card">
+            <div class="cert-image" data-preview="assets/certs/scada.jpg" data-title="Basics of SCADA &amp; RTU" role="button" tabindex="0" aria-label="Preview Basics of SCADA &amp; RTU">
+              <img src="assets/certs/scada.jpg" alt="Basics of SCADA &amp; RTU certificate" loading="lazy">
+              <span class="cert-zoom">Preview</span>
+            </div>
+            <div class="cert-status">ABB Internal Training</div>
+            <h3 class="cert-title">Basics of SCADA &amp; RTU</h3>
+            <div class="cert-meta">Fundamentals of SCADA systems and remote terminal units.</div>
+            <span class="cert-tag">SCADA</span>
+          </article>
+          <article class="card cert-card">
+            <div class="cert-image" data-preview="assets/certs/pdu.jpg" data-title="Intro to ABB PDU/RPU/BCM" role="button" tabindex="0" aria-label="Preview Intro to ABB PDU/RPU/BCM">
+              <img src="assets/certs/pdu.jpg" alt="Intro to ABB PDU/RPU/BCM certificate" loading="lazy">
+              <span class="cert-zoom">Preview</span>
+            </div>
+            <div class="cert-status">ABB Internal Training</div>
+            <h3 class="cert-title">Intro to ABB PDU/RPU/BCM</h3>
+            <div class="cert-meta">Power distribution, remote power panel, and branch circuit monitoring products.</div>
+            <span class="cert-tag">Data Center Power</span>
+          </article>
+          <article class="card cert-card">
+            <div class="cert-image" data-preview="assets/certs/datacenter.jpg" data-title="ABB's Data Center Offering &amp; Differentiators" role="button" tabindex="0" aria-label="Preview ABB's Data Center Offering &amp; Differentiators">
+              <img src="assets/certs/datacenter.jpg" alt="ABB's Data Center Offering &amp; Differentiators certificate" loading="lazy">
+              <span class="cert-zoom">Preview</span>
+            </div>
+            <div class="cert-status">ABB Internal Training</div>
+            <h3 class="cert-title">ABB's Data Center Offering &amp; Differentiators</h3>
+            <div class="cert-meta">ABB's data center portfolio and competitive differentiators.</div>
+            <span class="cert-tag">Data Center</span>
+          </article>
+          <article class="card cert-card">
+            <div class="cert-image" data-preview="assets/certs/QCW_Intro.jpg" data-title="ELSP Quality Wins: Introduction" role="button" tabindex="0" aria-label="Preview ELSP Quality Wins: Introduction">
+              <img src="assets/certs/QCW_Intro.jpg" alt="ELSP Quality Wins: Introduction certificate" loading="lazy">
+              <span class="cert-zoom">Preview</span>
+            </div>
+            <div class="cert-status">ABB Internal Training</div>
+            <h3 class="cert-title">ELSP Quality Wins: Introduction</h3>
+            <div class="cert-meta">Introduction to ABB's quality program and problem-solving approach.</div>
+            <span class="cert-tag">Quality</span>
+          </article>
+          <article class="card cert-card">
+            <div class="cert-image" data-preview="assets/certs/yellow.jpg" data-title="Lean Six Sigma: Yellow Belt" role="button" tabindex="0" aria-label="Preview Lean Six Sigma: Yellow Belt">
+              <img src="assets/certs/yellow.jpg" alt="Lean Six Sigma: Yellow Belt certificate" loading="lazy">
+              <span class="cert-zoom">Preview</span>
+            </div>
+            <div class="cert-status">ABB Internal Training</div>
+            <h3 class="cert-title">Lean Six Sigma: Yellow Belt</h3>
+            <div class="cert-meta">Process improvement methods and defect reduction fundamentals.</div>
+            <span class="cert-tag">Lean Six Sigma</span>
+          </article>
+          <article class="card cert-card">
+            <div class="cert-image" data-preview="assets/certs/white.jpg" data-title="Lean Six Sigma: White Belt" role="button" tabindex="0" aria-label="Preview Lean Six Sigma: White Belt">
+              <img src="assets/certs/white.jpg" alt="Lean Six Sigma: White Belt certificate" loading="lazy">
+              <span class="cert-zoom">Preview</span>
+            </div>
+            <div class="cert-status">ABB Internal Training</div>
+            <h3 class="cert-title">Lean Six Sigma: White Belt</h3>
+            <div class="cert-meta">Introduction to Lean Six Sigma concepts.</div>
+            <span class="cert-tag">Lean Six Sigma</span>
+          </article>
+          <article class="card cert-card">
+            <div class="cert-image" data-preview="assets/certs/windchill.jpg" data-title="GPLM Windchill MBOM Management" role="button" tabindex="0" aria-label="Preview GPLM Windchill MBOM Management">
+              <img src="assets/certs/windchill.jpg" alt="GPLM Windchill MBOM Management certificate" loading="lazy">
+              <span class="cert-zoom">Preview</span>
+            </div>
+            <div class="cert-status">ABB Internal Training</div>
+            <h3 class="cert-title">GPLM Windchill MBOM Management</h3>
+            <div class="cert-meta">Manufacturing BOM management in Windchill PLM.</div>
+            <span class="cert-tag">PLM</span>
+          </article>
+          <article class="card cert-card">
+            <div class="cert-image" data-preview="assets/certs/smartbuilding.jpg" data-title="Introduction to Smart Building" role="button" tabindex="0" aria-label="Preview Introduction to Smart Building">
+              <img src="assets/certs/smartbuilding.jpg" alt="Introduction to Smart Building certificate" loading="lazy">
+              <span class="cert-zoom">Preview</span>
+            </div>
+            <div class="cert-status">ABB Internal Training</div>
+            <h3 class="cert-title">Introduction to Smart Building</h3>
+            <div class="cert-meta">Smart building systems and automation overview.</div>
+            <span class="cert-tag">Smart Building</span>
           </article>
         </div>
       </div>
@@ -904,14 +988,10 @@
         <p style="font-size:1.1rem; color:var(--muted); max-width:600px; margin:0 auto 1.6rem;">
           Open to opportunities in VLSI design, verification, and physical implementation. Let's connect!
         </p>
-        <div style="display:flex; flex-direction:column; align-items:center; gap:1rem; margin-bottom:1.5rem">
-          <a href="mailto:vlsi.shubh@gmail.com" style="font-size:1.05rem">vlsi.shubh@gmail.com</a>
-          <a href="https://github.com/VLSI-Shubh" target="_blank" rel="noopener" style="font-size:1.05rem">github.com/VLSI-Shubh</a>
-          <a href="https://linkedin.com/in/shubhamupadhyay0804" target="_blank" rel="noopener" style="font-size:1.05rem">linkedin.com/in/shubhamupadhyay0804</a>
-        </div>
         <div class="cta-row">
-          <a class="btn" href="mailto:vlsi.shubh@gmail.com">Send Email</a>
-          <a class="btn outline" href="#projects">View Projects</a>
+          <a class="btn" href="mailto:vlsi.shubh@gmail.com">Email Me</a>
+          <a class="btn outline" href="https://github.com/VLSI-Shubh" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn outline" href="https://linkedin.com/in/shubhamupadhyay0804" target="_blank" rel="noopener">LinkedIn</a>
         </div>
       </div>
     </section>
@@ -919,8 +999,18 @@
   </main>
 
   <footer>
-    <p>&copy; 2025 Shubham Upadhyay. All rights reserved.</p>
+    <p>&copy; 2026 Shubham Upadhyay. All rights reserved.</p>
   </footer>
+
+  <div id="previewModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Certificate preview">
+    <div class="modal">
+      <div class="modal-header">
+        <div id="modalTitle" class="modal-title">Preview</div>
+        <button id="modalClose" class="modal-close" type="button" aria-label="Close preview">Close</button>
+      </div>
+      <div class="modal-body"><img id="modalImg" alt="Certificate preview"></div>
+    </div>
+  </div>
 
   <button class="go-to-top" id="goToTop" aria-label="Go to top">↑</button>
 

@@ -83,7 +83,7 @@ def create_blog_post(folder_path):
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>{title} | Shubham Upadhyay</title>
 
-<meta name="description" content="{title} - VLSI Design Blog"/>
+<meta name="description" content="{title} - Engineering Blog by Shubham Upadhyay"/>
 <meta property="og:title" content="{title}"/>
 <meta property="og:type" content="article"/>
 
@@ -248,6 +248,7 @@ def create_blog_post(folder_path):
     <a href="/index.html#featured-blog" class="nav-link">Blog</a>
     <a href="/index.html#skills" class="nav-link">Skills</a>
     <a href="/index.html#experience" class="nav-link">Experience</a>
+    <a href="/index.html#electrical-projects" class="nav-link">Project History</a>
     <a href="/index.html#certifications" class="nav-link">Certifications</a>
     <a href="/blog/" class="nav-link">All Posts</a>
     <a href="/index.html#contact" class="nav-link">Contact</a>
@@ -269,7 +270,7 @@ def create_blog_post(folder_path):
 
   <!-- Footer -->
   <footer style="text-align:center; padding:2rem 1rem; color:var(--muted); border-top:1px solid var(--border); margin-top: 3rem;">
-    <p>&copy; 2025 Shubham Upadhyay. All rights reserved.</p>
+    <p>&copy; {datetime.now().year} Shubham Upadhyay. All rights reserved.</p>
   </footer>
 
   <!-- Go to Top Button -->
