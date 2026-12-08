@@ -49,7 +49,7 @@ I work in digital hardware design with a focus on RTL development, pipelined pro
 ## Selected Projects
 
 ### **Round-Robin Arbiter**  
-[github.com/VLSI-Shubh/Round-Robin-Arbiter](https://github.com/VLSI-Shubh/Round-Robin-Arbiter)  
+[github.com/EngineeredByShubh/Round-Robin-Arbiter](https://github.com/EngineeredByShubh/Round-Robin-Arbiter)  
 A fair arbitration unit supporting cyclic priority rotation under concurrent requests. Includes clean control logic and simulation validation.
 
 ### **RISC-V RV32I Processor**  
