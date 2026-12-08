@@ -53,27 +53,27 @@ I work in digital hardware design with a focus on RTL development, pipelined pro
 A fair arbitration unit supporting cyclic priority rotation under concurrent requests. Includes clean control logic and simulation validation.
 
 ### **RISC-V RV32I Processor**  
-[github.com/VLSI-Shubh/RISCV-32I-Processor](https://github.com/VLSI-Shubh/RISCV-32I-Processor)  
+[github.com/EngineeredByShubh/RISCV-32I-Processor](https://github.com/EngineeredByShubh/RISCV-32I-Processor)  
 A 32-bit RISC-V implementation featuring both single-cycle and 5-stage pipelined architectures with hazard detection, forwarding, branch logic, and verification benches.
 
 ### **Asynchronous FIFO**  
-[github.com/VLSI-Shubh/Asynchronous-FIFO](https://github.com/VLSI-Shubh/Asynchronous-FIFO)  
+[github.com/EngineeredByShubh/Asynchronous-FIFO](https://github.com/EngineeredByShubh/Asynchronous-FIFO)  
 CDC-safe FIFO using Gray-coded pointers and multi-flop synchronization. Verified across boundary and corner cases.
 
 ### **Synchronous FIFO**  
-[github.com/VLSI-Shubh/Synchronous-FIFO](https://github.com/VLSI-Shubh/Synchronous-FIFO)  
+[github.com/EngineeredByShubh/Synchronous-FIFO](https://github.com/EngineeredByShubh/Synchronous-FIFO)  
 Single-clock FIFO with parameterized width/depth and a modular verification framework.
 
 ### **Sorting Algorithm Visualizer (Python)**  
-[github.com/VLSI-Shubh/Sorting-Algorithm-Visualizer-in-Python](https://github.com/VLSI-Shubh/Sorting-Algorithm-Visualizer-in-Python)  
+[github.com/EngineeredByShubh/Sorting-Algorithm-Visualizer-in-Python](https://github.com/EngineeredByShubh/Sorting-Algorithm-Visualizer-in-Python)  
 Interactive visualization tool demonstrating sorting behavior and algorithmic flow.
 
 ### **Linear Feedback Shift Register (LFSR)**  
-[github.com/VLSI-Shubh/Linear-Feedback-Shift-Register-LFSR-](https://github.com/VLSI-Shubh/Linear-Feedback-Shift-Register-LFSR-)  
+[github.com/EngineeredByShubh/Linear-Feedback-Shift-Register-LFSR](https://github.com/EngineeredByShubh/Linear-Feedback-Shift-Register-LFSR)  
 Pseudo-random sequence generator implemented in Verilog for test patterns and simple BIST concepts.
 
 ### **Smart Traffic Controller (FSM)**  
-[github.com/VLSI-Shubh/Smart-Traffic-Controller-FSM](https://github.com/VLSI-Shubh/Smart-Traffic-Controller-FSM)  
+[github.com/EngineeredByShubh/Smart-Traffic-Controller-FSM](https://github.com/EngineeredByShubh/Smart-Traffic-Controller-FSM)  
 Finite state machine with timing logic and well-structured state transitions to demonstrate control-path design.
 
 
